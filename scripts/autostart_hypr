@@ -1,0 +1,11 @@
+#!/bin/sh
+
+#bad autostart script
+sleep 2s
+vesktop &
+Telegram &
+alacritty -e cmus &
+sleep 1s
+
+hyprctl dispatch workspace name:firefox
+zen-browser &
